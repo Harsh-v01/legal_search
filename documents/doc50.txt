@@ -1,0 +1,63 @@
+Case No: 441/1973
+Court: Magistrate Court, Jaipur
+Date of Fine Order: 21st June 1973
+Sections Applied: Section 138 of Negotiable Instruments Act, 1881 (Dishonour of cheque for insufficiency of funds)
+
+Background:
+This is one of the early cases under Section 138 of the Negotiable Instruments Act involving dishonor of a cheque issued by Mr. Ramsaran Jewellers to Rajasthan Textiles for payment of goods supplied.
+
+Case Details:
+Mr. Kishore Agrawal, proprietor of Rajasthan Textiles, supplied cotton fabric worth Rs. 15,000 to Ramsaran Jewellers in March 1973. The accused, Mr. Ramsaran Singh, issued cheque no. 001234 dated 15th April 1973 drawn on Punjab National Bank, Jaipur.
+
+Sequence of Events:
+1. Goods supplied: 10th March 1973
+2. Cheque issued: 15th April 1973
+3. Cheque presented: 20th April 1973
+4. Cheque dishonored: 21st April 1973
+5. Legal notice served: 30th April 1973
+6. Complaint filed: 20th May 1973
+
+Reason for Dishonor:
+The cheque was returned by the bank with the endorsement "Insufficient Funds" as the accused's account had a balance of only Rs. 2,500 against the cheque amount of Rs. 15,000.
+
+Legal Notice:
+As required under the Act, the complainant served a legal notice on the accused demanding payment within 15 days. The notice was served through registered post and personally, but the accused failed to make payment.
+
+Accused's Defense:
+Mr. Ramsaran Singh claimed that:
+1. He expected money from his debtors before the cheque date
+2. Some customers defaulted on payments
+3. He had genuine intention to honor the cheque
+4. Business downturn affected his financial position
+
+Evidence Presented:
+1. Original dishonored cheque
+2. Bank's return memo
+3. Goods delivery challan
+4. Legal notice and postal receipts
+5. Acknowledgment of debt by accused
+
+Magistrate's Observations:
+The Court noted that this was during the early period of Section 138 implementation and observed:
+- The provision was enacted to restore confidence in negotiable instruments
+- Mere lack of funds cannot be excuse for issuing cheques
+- Legal notice procedure was properly followed
+- All ingredients of Section 138 were satisfied
+
+Previous Warnings:
+The Court noted that the accused had issued several other dishonored cheques to different parties, indicating a pattern of irresponsible financial behavior.
+
+Judgment:
+The Magistrate Court convicted the accused under Section 138 and imposed:
+- Fine of Rs. 5,000 (significant amount in 1973)
+- In default of payment, simple imprisonment for 6 months
+- Compensation of Rs. 15,000 to the complainant
+
+Court's Reasoning:
+The Court emphasized that the Negotiable Instruments Act was designed to ensure commercial morality and that issuing cheques without sufficient funds undermines the entire banking system.
+
+Historical Significance:
+This case represents early judicial interpretation of Section 138, establishing important precedents for:
+- Strict liability nature of the offense
+- Importance of legal notice requirements
+- Commercial morality in business transactions

@@ -1,0 +1,31 @@
+Case No: 789/2022
+Court: High Court of Karnataka
+Date of Hearing: 10th July 2022
+Sections Applied: Section 138 of Negotiable Instruments Act, 1881 (Dishonour of cheque for insufficiency of funds)
+
+Background:
+The petitioner, ABC Enterprises, filed a complaint against XYZ Corporation for dishonor of a cheque worth Rs. 15,00,000 issued as payment for goods supplied.
+
+Case Details:
+ABC Enterprises supplied electronic components worth Rs. 15,00,000 to XYZ Corporation under a purchase agreement dated 5th March 2021. XYZ Corporation issued cheque no. 245678 dated 15th April 2021 as payment. When the cheque was presented for clearance, it was dishonored due to insufficient funds.
+
+Legal Proceedings:
+A legal notice was served to XYZ Corporation within 30 days of dishonor as required under Section 138. Despite receiving the notice, XYZ Corporation failed to make payment within the statutory period of 15 days. Subsequently, a complaint was filed within one month of the expiry of the notice period.
+
+Arguments by Petitioner:
+1. Valid business transaction with proper documentation
+2. Cheque issued voluntarily as payment
+3. Proper legal notice served within prescribed time
+4. All procedural requirements under Section 138 complied with
+
+Arguments by Respondent:
+1. Financial difficulties due to COVID-19 pandemic
+2. Goods supplied were defective and not as per specifications
+3. Request for time to arrange payment
+4. Willingness to settle the matter amicably
+
+Court's Observations:
+The High Court noted that while the respondent faced genuine financial difficulties, this cannot be a defense for dishonor of cheque under Section 138. The Court emphasized that the Negotiable Instruments Act is strict and provides limited defenses.
+
+Current Status:
+The matter is scheduled for final arguments on 25th August 2022. The Court has indicated its inclination to convict the respondent while considering the mitigating circumstances for sentencing.

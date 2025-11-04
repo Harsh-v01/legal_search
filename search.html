@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Legal Document Search</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 16px;
+        }
+        
+        .search-box {
+            width: 100%;
+            padding: 15px;
+            font-size: 16px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            box-sizing: border-box;
+        }
+        
+        .search-box:focus {
+            border-color: #4CAF50;
+            outline: none;
+        }
+        
+        .results {
+            margin-top: 20px;
+        }
+        
+        .result {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .doc-name {
+            font-weight: bold;
+            color: #2c5aa0;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        
+        .doc-content {
+            line-height: 1.6;
+            color: #444;
+            margin-bottom: 10px;
+        }
+        
+        .score {
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .highlight {
+            background-color: #ffeb3b;
+            padding: 2px 4px;
+            border-radius: 3px;
+        }
+        
+        .no-results {
+            text-align: center;
+            color: #666;
+            font-style: italic;
+            padding: 40px;
+            background: white;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+        
+        .example-searches {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            margin-bottom: 20px;
+        }
+        
+        .example-search {
+            display: inline-block;
+            background: #e3f2fd;
+            color: #1976d2;
+            padding: 5px 10px;
+            margin: 3px;
+            border-radius: 15px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        
+        .example-search:hover {
+            background: #bbdefb;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>📚 Legal Document Search</h1>
+        <p class="subtitle">Search through 100 legal documents</p>
+    </div>
+    
+    <input type="text" class="search-box" id="searchInput" 
+           placeholder="Enter search terms... (e.g., Supreme Court, Section 420, murder case)">
+    
+    <div class="example-searches">
+        <span class="example-search" onclick="searchFor('Supreme Court')">Supreme Court</span>
+        <span class="example-search" onclick="searchFor('Section 420')">Section 420</span>
+        <span class="example-search" onclick="searchFor('murder')">murder</span>
+        <span class="example-search" onclick="searchFor('consumer protection')">consumer protection</span>
+    </div>
+    
+    <div class="results" id="results">
+        <div class="no-results">
+            Enter a search term above to find relevant legal documents
+        </div>
+    </div>
+
+    <script>
+        const documents = {'doc1.txt': "Case No: 123/2020\nCourt: District Court, New Delhi\nDate Filed: 12th March 2020\nSections Applied: Section 420 of Indian Penal Code (Cheating and dishonestly inducing delivery of property)\n\nBackground:\nThe complainant, Mr. Rajesh Kumar, filed a case against the accused, Ms. Priya Sharma, alleging fraudulent activities in a property transaction. The accused allegedly misrepresented facts about a commercial property in Connaught Place and induced the complainant to invest Rs. 50,00,000.\n\nCase Details:\nThe complainant approached the accused through a mutual friend for property investment opportunities. The accused presented fabricated documents showing ownership of a prime commercial property and promised guaranteed returns of 15% annually. After receiving the investment amount, the accused disappeared, and subsequent investigation revealed that the property documents were forged.\n\nArguments Presented:\nProsecution argued that the accused deliberately deceived the complainant with false documents and promises. The defense claimed lack of intent to cheat and argued that it was a civil dispute regarding breach of contract rather than a criminal matter.\n\nCourt's Observation:\nThe Hon'ble Court noted that the evidence clearly showed fabricated documents and deliberate misrepresentation. The accused's disappearance after receiving money indicated guilty mind and criminal intent.\n\nJudgment:\nThe Court found the accused guilty under Section 420 IPC and sentenced her to 3 years imprisonment with a fine of Rs. 1,00,000. The Court also ordered compensation of Rs. 50,00,000 to be paid to the complainant.", 'doc10.txt': "Case No: 951/2013\nCourt: District Consumer Disputes Redressal Forum, Kolkata\nDate of Award: 22nd February 2013\nSections Applied: Section 12 of Consumer Protection Act, 1986 (Composition and jurisdiction of District Forum)\n\nBackground:\nMrs. Meera Banerjee filed a consumer complaint against City Hospital and Dr. Amit Sharma alleging medical negligence during her husband's treatment, resulting in his death.\n\nComplainant's Case:\nMr. Ravi Banerjee was admitted to City Hospital on 15th August 2012 with chest pain. Despite clear symptoms of heart attack, the attending physician Dr. Amit Sharma allegedly delayed proper treatment and administered wrong medication, leading to the patient's death on 17th August 2012.\n\nSpecific Allegations:\n1. Delay in conducting ECG and other diagnostic tests\n2. Administration of contraindicated medication\n3. Failure to refer to cardiologist in time\n4. Inadequate monitoring during critical period\n5. Poor post-operative care\n\nExpert Medical Opinion:\nThe complainant produced expert medical testimony from Dr. Rajesh Kumar, a senior cardiologist, who opined that:\n- Standard protocol for chest pain was not followed\n- Delay in treatment directly contributed to patient's death\n- The medication given was inappropriate for the patient's condition\n\nHospital's Defense:\nCity Hospital and Dr. Sharma defended the case stating that:\n1. All standard procedures were followed\n2. Patient's condition was critical upon admission\n3. Best possible treatment was provided\n4. Death was due to patient's pre-existing conditions\n5. No negligence on part of medical staff\n\nEvidence Examined:\n1. Hospital records and case sheets\n2. Expert medical opinions from both sides\n3. Witness testimony of hospital staff\n4. Medical literature on treatment protocols\n5. Patient's previous medical history\n\nConsumer Forum's Analysis:\nThe Forum examined all evidence and noted several lapses in treatment:\n- Unnecessary delay in diagnostic procedures\n- Lack of proper documentation\n- Failure to follow established medical protocols\n- Inadequate supervision by senior doctors\n\nFindings:\nThe Forum found that there was clear deficiency in service by both the hospital and the doctor. The death could have been prevented with timely and appropriate treatment.\n\nCompensation Awarded:\nThe Consumer Forum ordered:\n1. Rs. 15,00,000 as compensation for mental agony and loss\n2. Rs. 2,00,000 towards medical expenses incurred\n3. Rs. 50,000 towards litigation costs\n4. 9% interest per annum from the date of filing complaint\n\nFuture Directions:\nThe Forum also directed the hospital to improve their emergency protocols and ensure proper training of medical staff to prevent such incidents in future.", 'doc100.txt': 'Case No: 991/2023\nCourt: State Consumer Disputes Redressal Commission, Maharashtra\nDate of Order: 31st August 2023\nSections Applied: Section 18 of Consumer Protection Act, 2019 (Powers of State Commission)\n\nBackground:\nThis is a consumer complaint filed by Ms. Aditi Sharma against ElectroMax Appliances and Samsung India for defective refrigerator and deficient service, seeking replacement and compensation.\n\nComplainant\'s Case:\nMs. Sharma purchased a Samsung double-door refrigerator worth Rs. 85,000 from ElectroMax Appliances in January 2023. Within three months, the refrigerator developed multiple defects including temperature control issues, excessive noise, and ice formation problems.\n\nTimeline of Events:\n- Purchase Date: 15th January 2023\n- First complaint: 20th April 2023\n- Service visits: 25th April, 10th May, 28th May 2023\n- Replacement demand: 15th June 2023\n- Consumer forum complaint: 20th July 2023\n\nDefects Reported:\n1. Temperature fluctuation in both compartments\n2. Excessive noise and vibration\n3. Automatic ice maker malfunction\n4. Door seal problems causing energy loss\n5. Digital display showing error codes\n\nService History:\nDespite multiple service visits, the problems persisted:\n- 1st visit: Thermostat adjustment (temporary fix)\n- 2nd visit: Compressor repair (unsuccessful)\n- 3rd visit: Parts replacement (problems continued)\n\nComplainant\'s Demands:\n1. Replacement with new refrigerator of same model\n2. Compensation for mental harassment: Rs. 50,000\n3. Refund of service charges paid: Rs. 5,000\n4. Litigation expenses: Rs. 10,000\n\nDefense by ElectroMax Appliances:\n1. Proper after-sales service provided\n2. Technical issues are covered under warranty\n3. No manufacturing defect, only minor adjustments needed\n4. Complainant being unreasonably demanding\n\nDefense by Samsung India:\n1. Product meets all quality standards\n2. Defects covered under comprehensive warranty\n3. Authorized service center provided prompt service\n4. No evidence of manufacturing defect\n\nExpert Technical Opinion:\nThe Commission appointed an independent expert who found:\n- Multiple manufacturing defects in cooling system\n- Substandard compressor installation\n- Door seal not meeting specifications\n- Overall poor quality control\n\nEvidence Examined:\n1. Purchase invoice and warranty card\n2. Service reports and visit records\n3. Photographs and videos of defects\n4. Expert technical assessment report\n5. Comparative analysis with similar products\n\nLegal Provisions Applied:\nUnder Consumer Protection Act 2019:\n- Section 2(11): Definition of defective goods\n- Section 2(47): Definition of unfair trade practice\n- Section 18: Powers of State Commission\n\nCommission\'s Findings:\nThe State Commission found:\n1. Clear manufacturing defects in the product\n2. Deficient service by both respondents\n3. Unfair trade practice in selling defective goods\n4. Mental harassment to consumer\n\nKey Observations:\n"A consumer has the right to expect that a premium appliance worth Rs. 85,000 should function properly for a reasonable period. Repeated failures indicate fundamental defects that cannot be rectified through minor repairs."\n\nOrder Passed:\nThe Commission directed:\n1. ElectroMax to replace refrigerator with new unit within 30 days\n2. Samsung to provide extended warranty of 5 years on new unit\n3. Joint payment of Rs. 25,000 as compensation for harassment\n4. Refund of Rs. 5,000 for service charges\n5. Rs. 8,000 towards litigation costs\n\nCompliance Timeline:\n- Replacement: Within 30 days\n- Compensation payment: Within 45 days\n- Non-compliance will attract 12% interest per annum\n\nConsumer Rights Impact:\nThis case reinforces important consumer rights:\n- Right to receive quality goods\n- Right to effective redressal\n- Right to compensation for deficiency\n- Protection against unfair trade practices', 'doc11.txt': 'Case No: 102/2012. The Supreme Court delivered a landmark judgment on 3rd March 2012 regarding Section 377.', 'doc12.txt': 'Case No: 203/2011. The High Court dismissed the petition on 14th April 2011 under Section 302.', 'doc13.txt': 'Case No: 304/2010. The District Court ordered investigation on 25th May 2010 under Section 420.', 'doc14.txt': 'Case No: 405/2009. The Magistrate Court granted interim relief on 16th June 2009 under Section 498A.', 'doc15.txt': "Case No: 506/2008\nCourt: Family Court, Delhi\nDate of Maintenance Order: 27th July 2008\nSections Applied: Section 125 of Code of Criminal Procedure (Order for maintenance of wives, children and parents)\n\nBackground:\nMrs. Priya Gupta filed an application seeking maintenance from her husband Mr. Rohit Gupta and his parents under Section 125 CrPC after being thrown out of the matrimonial home.\n\nApplicant's Case:\nThe applicant married Mr. Rohit Gupta in May 2005. She alleged that after the birth of their daughter in 2007, her husband and in-laws started harassing her for additional dowry and eventually threw her out of the house in March 2008. She has been living with her parents since then with no source of income.\n\nFinancial Background:\n- Respondent's monthly income: Rs. 45,000 (Government employee)\n- Applicant's income: Nil (homemaker)\n- Child's age: 1 year\n- Monthly expenses claimed: Rs. 20,000\n\nRespondent's Defense:\nMr. Rohit Gupta claimed that his wife left voluntarily after quarrels and refused to return despite his requests. He argued that his salary was only Rs. 35,000 and he had to support his elderly parents as well.\n\nEvidence Presented:\n1. Marriage certificate and birth certificate of child\n2. Salary certificate of respondent\n3. Medical bills of the child\n4. Witness testimony of neighbors about the harassment\n5. Police complaint filed by applicant\n\nCourt's Examination:\nThe Family Court found that the respondent had sufficient means to provide maintenance. The Court noted that the applicant was forced to leave the matrimonial home due to harassment and had no independent source of income.\n\nKey Observations:\n1. Respondent's actual salary was Rs. 45,000 as confirmed by official records\n2. Applicant's testimony was consistent and credible\n3. Child's welfare is paramount consideration\n4. No evidence of applicant leaving voluntarily\n\nMaintenance Order:\nThe Court ordered monthly maintenance of:\n- Rs. 8,000 for the applicant (wife)\n- Rs. 5,000 for the minor child\n- Total: Rs. 13,000 per month\n\nAdditional Directions:\n1. Maintenance to be paid by 5th of every month\n2. Respondent to bear child's medical and educational expenses separately\n3. Arrears of maintenance from March 2008 to be paid within 3 months\n4. Review of maintenance amount after 2 years or change in circumstances\n\nEnforcement Mechanism:\nThe Court warned that failure to pay maintenance would result in imprisonment and attachment of salary through the respondent's employer.", 'doc16.txt': 'Case No: 607/2007. The Civil Court resolved property dispute on 8th August 2007 under Section 9 of CPC.', 'doc17.txt': 'Case No: 708/2006. The Supreme Court reviewed constitutional validity on 19th September 2006 under Article 21.'};
+        
+        function searchFor(term) {
+            document.getElementById('searchInput').value = term;
+            performSearch(term);
+        }
+        
+        function performSearch(query) {
+            const resultsDiv = document.getElementById('results');
+            
+            if (!query.trim()) {
+                resultsDiv.innerHTML = '<div class="no-results">Enter a search term above to find relevant legal documents</div>';
+                return;
+            }
+            
+            const results = [];
+            const searchTerm = query.toLowerCase();
+            
+            for (const [filename, content] of Object.entries(documents)) {
+                const contentLower = content.toLowerCase();
+                if (contentLower.includes(searchTerm)) {
+                    const matches = (contentLower.match(new RegExp(searchTerm, 'g')) || []).length;
+                    const firstMatch = contentLower.indexOf(searchTerm);
+                    const score = matches + (firstMatch < 200 ? 0.5 : 0);
+                    
+                    results.push({
+                        filename: filename,
+                        content: content,
+                        score: score
+                    });
+                }
+            }
+            
+            results.sort((a, b) => b.score - a.score);
+            
+            if (results.length === 0) {
+                resultsDiv.innerHTML = `<div class="no-results">No documents found</div>`;
+                return;
+            }
+            
+            let html = `<div style="margin-bottom: 20px; color: #666;">${results.length} documents found</div>`;
+            
+            results.slice(0, 8).forEach(result => {
+                const highlighted = highlightText(result.content, query);
+                html += `
+                    <div class="result">
+                        <div class="doc-name">${result.filename}</div>
+                        <div class="doc-content">${highlighted}</div>
+                        <div class="score">Relevance: ${result.score.toFixed(1)}</div>
+                    </div>
+                `;
+            });
+            
+            resultsDiv.innerHTML = html;
+        }
+        
+        function highlightText(text, query) {
+            if (!query) return text;
+            const regex = new RegExp(`(${query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'gi');
+            return text.replace(regex, '<span class="highlight">$1</span>');
+        }
+        
+        document.getElementById('searchInput').addEventListener('input', function(e) {
+            const query = e.target.value;
+            if (query.length > 2) {
+                performSearch(query);
+            } else if (query.length === 0) {
+                document.getElementById('results').innerHTML = '<div class="no-results">Enter a search term above to find relevant legal documents</div>';
+            }
+        });
+        
+        document.getElementById('searchInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                performSearch(e.target.value);
+            }
+        });
+    </script>
+</body>
+</html>

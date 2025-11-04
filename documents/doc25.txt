@@ -1,0 +1,69 @@
+Case No: 616/1998
+Court: Civil Court, Ahmedabad
+Date of Injunction Order: 17th May 1998
+Sections Applied: Order 39 Rule 1 of Code of Civil Procedure (Temporary injunctions)
+
+Background:
+This case involves a trademark infringement dispute between two pharmaceutical companies over the use of similar brand names for cough syrup medications.
+
+Plaintiff's Case:
+Gujarat Pharmaceuticals Ltd. filed a suit seeking permanent injunction against Western Drugs Pvt. Ltd. for using the trademark "COUGHEND" which is allegedly similar to plaintiff's registered trademark "COFF-END" used for cough syrup since 1990.
+
+Details of Dispute:
+The plaintiff claimed exclusive rights over the trademark "COFF-END" registered in 1991 under Class 5 for pharmaceutical preparations. The defendant launched their product "COUGHEND" in March 1998, which the plaintiff alleged was deceptively similar and likely to cause confusion among consumers.
+
+Trademark Registration Details:
+- Plaintiff's mark: "COFF-END" (Registered: 15th April 1991)
+- Registration No: TM-456789
+- Class: 5 (Pharmaceutical preparations)
+- First use: January 1990
+
+Defendant's Response:
+Western Drugs argued that:
+1. Their mark "COUGHEND" is phonetically and visually different
+2. Both are descriptive marks relating to cough treatment
+3. No actual confusion has been proved
+4. They have been using the mark in good faith
+
+Evidence Presented by Plaintiff:
+1. Certificate of trademark registration
+2. Sales figures showing continuous use since 1990
+3. Advertising and promotional materials
+4. Market research showing brand recognition
+5. Evidence of potential consumer confusion
+
+Interim Relief Sought:
+The plaintiff sought urgent interim injunction to prevent defendant from:
+1. Manufacturing products under "COUGHEND" mark
+2. Using similar packaging and trade dress
+3. Advertising or promoting the infringing product
+4. Selling existing stock
+
+Court's Prima Facie View:
+The Civil Court observed that:
+1. Plaintiff has established prima facie case
+2. Both marks relate to identical goods (cough syrup)
+3. Visual and phonetic similarity exists
+4. Balance of convenience favors plaintiff
+
+Legal Principles Applied:
+The Court applied the test of:
+- Likelihood of confusion among consumers
+- Similarity in appearance, sound, and meaning
+- Nature of goods and class of consumers
+- Strength of plaintiff's mark
+
+Injunction Order:
+The Court granted interim injunction restraining the defendant from:
+1. Using "COUGHEND" or any similar mark
+2. Manufacturing or selling products under the disputed mark
+3. Using similar packaging, color scheme, or trade dress
+
+Conditions Imposed:
+1. Plaintiff to furnish undertaking for damages
+2. Defendant to maintain accounts of sales
+3. Status quo to be maintained until trial
+4. Fast track hearing of the suit
+
+Impact on Pharmaceutical Industry:
+This case established important precedents for trademark protection in pharmaceutical sector, emphasizing the need for distinctiveness in drug names to avoid consumer confusion that could have health implications.
